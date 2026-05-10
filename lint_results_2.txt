@@ -1,0 +1,52 @@
+
+> app-temp@0.1.0 lint
+> eslint
+
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/app/api/admin/data/route.ts
+  6:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/app/api/cart/route.ts
+  3:10  warning  'cookies' is defined but never used  @typescript-eslint/no-unused-vars
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/app/api/checkout/route.ts
+  39:47  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/app/cart/page.tsx
+  11:46  error  Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            @typescript-eslint/no-explicit-any
+  22:5   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/app/cart/page.tsx:22:5
+  20 |
+  21 |   useEffect(() => {
+> 22 |     fetchCart();
+     |     ^^^^^^^^^ Avoid calling setState() directly within an effect
+  23 |   }, []);
+  24 |
+  25 |   const updateQuantity = async (cartId: string, quantity: number) => {  react-hooks/set-state-in-effect
+  64:67  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     react/no-unescaped-entities
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/app/checkout/page.tsx
+  10:46  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  55:14  warning  'error' is defined but never used         @typescript-eslint/no-unused-vars
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/app/dashboard/page.tsx
+  8:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/app/db-viewer/page.tsx
+   4:20  warning  'Table' is defined but never used         @typescript-eslint/no-unused-vars
+   8:51  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  18:14  warning  'err' is defined but never used           @typescript-eslint/no-unused-vars
+  95:58  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+/Users/manitejadaripelly/Documents/AI/food Delivery Project /src/context/AuthContext.tsx
+  3:54  warning  'useEffect' is defined but never used  @typescript-eslint/no-unused-vars
+
+✖ 14 problems (9 errors, 5 warnings)
+
